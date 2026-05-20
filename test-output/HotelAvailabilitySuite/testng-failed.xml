@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [HotelAvailabilitySuite]">
+  <test thread-count="2" parallel="methods" name="HotelSearchAndValidation(failed)">
+    <classes>
+      <class name="mini_project_hotel_availability.Hoteltest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="testHotelAvailability"/>
+        </methods>
+      </class> <!-- mini_project_hotel_availability.Hoteltest -->
+    </classes>
+  </test> <!-- HotelSearchAndValidation(failed) -->
+</suite> <!-- Failed suite [HotelAvailabilitySuite] -->

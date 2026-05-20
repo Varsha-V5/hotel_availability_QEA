@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-11T09:20:06 IST" name="Default suite" finished-at="2026-05-11T09:22:44 IST" duration-ms="157364">
+    <groups>
+    </groups>
+    <test started-at="2026-05-11T09:20:06 IST" name="Default test" finished-at="2026-05-11T09:22:44 IST" duration-ms="157364">
+      <class name="com.tests.TrivagoTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.tests.TrivagoTest@6a6cb05c]" started-at="2026-05-11T09:20:06 IST" name="setup" finished-at="2026-05-11T09:20:19 IST" duration-ms="12771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="findHotelsTest()[pri:1, instance:com.tests.TrivagoTest@6a6cb05c]" started-at="2026-05-11T09:20:19 IST" name="findHotelsTest" finished-at="2026-05-11T09:21:25 IST" duration-ms="66280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findHotelsTest -->
+        <test-method signature="verifyHotelsAndPrint()[pri:2, instance:com.tests.TrivagoTest@6a6cb05c]" started-at="2026-05-11T09:21:25 IST" name="verifyHotelsAndPrint" finished-at="2026-05-11T09:22:34 IST" duration-ms="68675" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHotelsAndPrint -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.tests.TrivagoTest@6a6cb05c]" started-at="2026-05-11T09:22:34 IST" name="tearDown" finished-at="2026-05-11T09:22:44 IST" duration-ms="9521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.tests.TrivagoTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
